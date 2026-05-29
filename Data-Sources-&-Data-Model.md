@@ -15,6 +15,8 @@ erDiagram
     DONOR {
         int id PK "Unique Donor ID"
         string donor_name "Name of the entity (Foundation, Gov, etc.)"
+        string country "Country (ISO code or Full Name)"
+        string region_city "Specific region, province, or city"
         string donor_type "Type (e.g., Private, Public, Multi-lateral)"
     }
 

@@ -1,5 +1,3 @@
-# Data Sources & Data Model
-
 This document describes the selected data sources for the prototype as well as the standardized, relational data model used to normalize external aid and funding data.
 
 ## 1. Data Source Matrix
